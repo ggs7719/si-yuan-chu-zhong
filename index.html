@@ -291,8 +291,11 @@
   .social{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
   @media (max-width:760px){.social{grid-template-columns:1fr}}
   .soc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+  a.soc{display:block;text-decoration:none;transition:border-color .2s ease}
+  a.soc:hover{border-color:var(--gold)}
   .soc h4{margin:0 0 4px;font-family:"Noto Serif TC",serif;font-size:1.1rem}
   .soc p{margin:0;color:var(--muted);font-size:.92rem}
+  .soc .handle{display:inline-block;margin-top:12px;font-size:.9rem;font-weight:700;color:var(--gold)}
 
   footer{margin-top:72px;background:var(--hero-bg);color:var(--hero-muted);padding:40px 0 48px}
   footer .fname{font-family:"Noto Serif TC",serif;font-weight:900;color:var(--hero-ink);font-size:1.3rem;letter-spacing:.08em}
@@ -746,21 +749,24 @@
       <div class="sec-head">
         <div class="tag">一組帳號，三款作品</div>
         <h2>社群</h2>
-        <p>開發過程同步發在社群上，三款作品輪流更新。FB 是為遊戲新開的粉絲團；IG 與 Threads 使用現有帳號，第一次發佈時確認要用哪個帳號後，連結會補在這裡。</p>
+        <p>開發過程同步發在社群上，三款作品輪流更新。2026 年 12 月 15 日三個平台都開張了，第一篇貼文已發出，歡迎追蹤。</p>
       </div>
       <div class="social">
-        <div class="soc">
-          <h4>Facebook 粉絲團<span class="chip g">籌備中</span></h4>
-          <p>「思源初衷(用AI工具做遊戲)」——為思源初衷新開的粉絲團，開發日誌與試玩消息的第一站。</p>
-        </div>
-        <div class="soc">
-          <h4>Instagram<span class="chip g">籌備中</span></h4>
-          <p>使用現有帳號經營，第一次發佈時確認帳號，專發遊戲開發日常。</p>
-        </div>
-        <div class="soc">
-          <h4>Threads<span class="chip g">籌備中</span></h4>
-          <p>同樣使用現有帳號，第一次發佈時確認帳號，短文記錄每天的進度與想法。</p>
-        </div>
+        <a class="soc" href="https://www.facebook.com/profile.php?id=61597811482046" target="_blank" rel="noopener noreferrer">
+          <h4>Facebook 粉絲專頁<span class="chip g">已開張</span></h4>
+          <p>「思源初衷 - 用ai工具做遊戲」——為思源初衷新開的粉絲專頁，開發日誌與試玩消息的第一站。</p>
+          <span class="handle">前往粉絲專頁 ↗</span>
+        </a>
+        <a class="soc" href="https://www.instagram.com/ggs77192023/" target="_blank" rel="noopener noreferrer">
+          <h4>Instagram<span class="chip g">已開張</span></h4>
+          <p>遊戲開發日常與主視覺分享，顯示名稱就是「思源初衷」。</p>
+          <span class="handle">@ggs77192023 ↗</span>
+        </a>
+        <a class="soc" href="https://www.threads.com/@ggs77192023" target="_blank" rel="noopener noreferrer">
+          <h4>Threads<span class="chip g">已開張</span></h4>
+          <p>短文記錄每天的進度與想法，開發日誌的即時版。</p>
+          <span class="handle">@ggs77192023 ↗</span>
+        </a>
       </div>
     </div>
   </section>
