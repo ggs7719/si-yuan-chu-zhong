@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>思源初衷 — 思源者工作室遊戲開發誌</title>
-<meta name="description" content="思源者工作室的遊戲開發誌：《分水汴》已上線 iAa 0.3.1 v01、《QQ一直都在》已上線 iAb 0.1.7 v02，瀏覽器直接玩；《烈焰戰棋》已上線 iAc 0.0.3 v03，瀏覽器直接玩；第四款《四十一歲：高中社團申請表，Again？》iAd 0.0.1 v01 開發中，目標 2026/12/31 上線序章＋第一章。" />
+<title>思源初衷 — 思源者股份有限公司．遊戲開發部</title>
+<meta name="description" content="開了十年的網站公司，突然想起來：一開始我們想做的是遊戲！思源者股份有限公司．遊戲開發部四款遊戲開發中：《分水汴》iAa 0.3.1 v01、《QQ一直都在》iAb 0.1.7 v02、《烈焰戰棋》iAc 0.0.3 v03 已上線瀏覽器直接玩；《四十一歲》iAd 0.0.1 v01 開發中，預計 2026/12/31 上線序章＋第一章。" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -70,14 +70,17 @@
   .hero{background:var(--hero-bg);color:var(--hero-ink);padding:56px 0 0;overflow:hidden}
   .hero .kicker{letter-spacing:.35em;font-size:.8rem;color:var(--gold);font-weight:700;margin:0 0 10px}
   .hero h1{font-size:clamp(2.6rem,8vw,4.6rem);font-weight:900;margin:0;line-height:1.15;letter-spacing:.06em}
-  .hero .lede{color:var(--hero-muted);max-width:640px;margin:18px 0 0;font-size:1.05rem}
+  .hero .subtitle{font-family:"Noto Serif TC",serif;font-size:clamp(1.05rem,2.6vw,1.35rem);font-weight:700;color:var(--gold);margin:14px 0 0;letter-spacing:.04em}
+  .hero .lede{color:var(--hero-muted);max-width:900px;margin:18px 0 0;font-size:1.05rem;line-height:1.9}
   .hero .lede strong{color:var(--hero-ink)}
+  .hero .lede .lede-line{display:block}
   .countdown{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 34px;align-items:center}
   .cd-box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:8px 16px;text-align:center;min-width:78px}
   .cd-box b{display:block;font-size:1.5rem;line-height:1.2;font-family:"Noto Serif TC",serif}
   .cd-box small{color:var(--hero-muted);font-size:.75rem;letter-spacing:.15em}
   .cd-note{color:var(--hero-muted);font-size:.92rem}
   .cd-note strong{color:var(--hero-ink)}
+  .cd-note ul{margin:6px 0 0;padding-left:1.2em;line-height:1.8}
 
   .diptych{display:grid;grid-template-columns:1fr 1fr;gap:0}
   .dip{position:relative;text-decoration:none;color:#fff;overflow:hidden;display:block}
@@ -86,7 +89,7 @@
   .dip .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,8,13,.88) 0%,rgba(5,8,13,.25) 55%,transparent 80%)}
   .dip .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 24px}
   .dip .genre{font-size:.78rem;letter-spacing:.25em;font-weight:700}
-  .dip.flame .genre{color:#ffb08c}.dip.water .genre{color:#8fe3de}
+  .dip.flame .genre{color:#ffb08c}.dip.water .genre{color:#8fe3de}.dip.qq .genre{color:#ffc4d1}.dip.again .genre{color:#ffe1a8}
   .dip h2{margin:4px 0 6px;font-size:clamp(1.7rem,4vw,2.4rem);font-weight:900;letter-spacing:.05em}
   .dip p{margin:0;color:#d8dee6;font-size:.94rem;max-width:420px}
   .dip .go{display:inline-block;margin-top:12px;font-size:.88rem;font-weight:700;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:6px 16px}
@@ -104,12 +107,14 @@
 
   /* comparison */
   .compare{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-  .compare .row{display:grid;grid-template-columns:130px 1fr 1fr;border-top:1px solid var(--line)}
+  .compare .row{display:grid;grid-template-columns:100px repeat(4,1fr);border-top:1px solid var(--line)}
   .compare .row:first-child{border-top:none}
   .compare .cell{padding:14px 18px;font-size:.95rem}
   .compare .cell.head{font-weight:700;color:var(--muted);font-size:.88rem;letter-spacing:.1em}
   .compare .cell.f{border-left:3px solid var(--ember)}
   .compare .cell.w{border-left:3px solid var(--teal)}
+  .compare .cell.q{border-left:3px solid var(--rose)}
+  .compare .cell.a{border-left:3px solid var(--gold)}
   .compare .gname{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.15rem}
   @media (max-width:720px){
     .compare .row{grid-template-columns:1fr 1fr}
@@ -222,6 +227,8 @@
   .day .what{font-size:.86rem;font-weight:700;margin-top:2px}
   .day.f{border-top:4px solid var(--ember)} .day.f .what{color:var(--ember-ink)}
   .day.w{border-top:4px solid var(--teal)} .day.w .what{color:var(--teal-ink)}
+  .day.q{border-top:4px solid var(--rose)} .day.q .what{color:var(--rose-ink)}
+  .day.a{border-top:4px solid var(--gold)} .day.a .what{color:var(--gold)}
   .day.rest{opacity:.75}.day.rest .what{color:var(--muted)}
 
   .cal-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
@@ -241,6 +248,8 @@
   .cal .cell .lbl{font-size:.72rem;font-weight:700;line-height:1.3}
   .cal .cell.f{border-top:3px solid var(--ember)} .cal .cell.f .lbl{color:var(--ember-ink)}
   .cal .cell.w{border-top:3px solid var(--teal)} .cal .cell.w .lbl{color:var(--teal-ink)}
+  .cal .cell.q{border-top:3px solid var(--rose)} .cal .cell.q .lbl{color:var(--rose-ink)}
+  .cal .cell.a{border-top:3px solid var(--gold)} .cal .cell.a .lbl{color:var(--gold)}
   .cal .cell.rest .lbl{color:var(--muted)}
   .cal .cell.launch{background:var(--hero-bg);color:var(--hero-ink);border-color:var(--gold)}
   .cal .cell.launch .lbl{color:var(--gold)}
@@ -310,9 +319,9 @@
 <nav aria-label="站內導覽">
   <div class="wrap">
     <a class="brand" href="#top">思源<span>初衷</span></a>
-    <a href="#lieyan">烈焰戰棋</a>
     <a href="#fenshui">分水汴</a>
     <a href="#qq">QQ一直都在</a>
+    <a href="#lieyan">烈焰戰棋</a>
     <a href="#again41">四十一歲</a>
     <a href="#schedule">開發排程</a>
     <a href="#devlog">開發日誌</a>
@@ -323,27 +332,32 @@
 
 <header class="hero" id="top">
   <div class="wrap">
-    <p class="kicker">思源者工作室 · 遊戲開發誌</p>
+    <p class="kicker">思源者股份有限公司．遊戲開發部</p>
     <h1>思源初衷</h1>
-    <p class="lede">兩款 Roguelike，同步開發。一款是棋盤上步步為營的<strong>《烈焰戰棋》</strong>，一款是末世水都三方搶水、牌組構築的<strong>《分水汴》</strong>。<strong>《分水汴》已上線 iAa 0.3.1 v01・瀏覽器直接玩</strong>，預計 <strong>2026/12/31 下一個大版本更新</strong>；<strong>《烈焰戰棋》已上線 iAc 0.0.3 v03・瀏覽器直接玩</strong>，12/31 里程碑版持續打磨中。另外，紀念紅貴賓 QQ 的陪伴遊戲<strong>《QQ一直都在》已上線 iAb 0.1.7 v02・瀏覽器直接玩</strong>，現在就能打開陪牠。第四款作品<strong>《四十一歲：高中社團申請表，Again？》iAd 0.0.1 v01 開發中</strong>，高中校園戀愛視覺小說，目標 <strong>2026/12/31 上線序章＋第一章</strong>，目前尚未開放試玩。</p>
+    <p class="subtitle">開了十年的網站公司，突然想起來：一開始我們想做的是遊戲！</p>
+    <p class="lede">
+      <span class="lede-line">四款遊戲開發中：</span>
+      <span class="lede-line"><strong>《分水汴》</strong>——水墨畫風＋爐石戰記＋殺戮尖塔＝末世水都，三方搶水；牌組構築，分水致勝。<strong>已上線 iAa 0.3.1 v01・瀏覽器直接玩！</strong></span>
+      <span class="lede-line"><strong>《QQ一直都在》</strong>——2D骨架＋真實照片＋寵物紀念＝餵食散步，沒有懲罰；靜靜陪伴，QQ還在。<strong>已上線 iAb 0.1.7 v02・瀏覽器直接玩！</strong></span>
+      <span class="lede-line"><strong>《烈焰戰棋》</strong>——像素風格＋陷陣之志＋聖火降魔錄＝中古世紀，火焰為上，運籌帷幄，以火為師。<strong>已上線 iAc 0.0.3 v03・瀏覽器直接玩！</strong></span>
+      <span class="lede-line"><strong>《四十一歲：高中社團申請表，Again？》</strong>——水彩畫風＋視覺小說＋漣漪影響＝高中生活，重新再來，回憶過去，改變現在。<strong>開發中，預計12/31上線序章＋第一章</strong></span>
+    </p>
     <div class="countdown" aria-label="距離 12 月 31 日里程碑倒數">
       <div class="cd-box"><b id="cd-days">–</b><small>天</small></div>
       <div class="cd-box"><b id="cd-hours">–</b><small>小時</small></div>
       <div class="cd-box"><b id="cd-mins">–</b><small>分鐘</small></div>
-      <p class="cd-note">距離 <strong>12/31 里程碑</strong>（《烈焰戰棋》iAc 0.0.3 v03 里程碑版、《分水汴》下一個大版本更新；《分水汴》iAa 0.3.1 v01 與《QQ一直都在》iAb 0.1.7 v02 已上線，瀏覽器直接玩；《四十一歲》iAd 0.0.1 v01 目標同日上線序章＋第一章）</p>
+      <div class="cd-box"><b id="cd-secs">–</b><small>秒</small></div>
+      <div class="cd-note">距離 <strong>12/31 里程碑</strong>
+        <ul>
+          <li>《分水汴》iAa 0.6.1：海盜可試玩</li>
+          <li>《QQ一直都在》iAb 0.2.1：房間／床上場景、現有圖片優化</li>
+          <li>《烈焰戰棋》iAc 0.1.1：前五章試玩版</li>
+          <li>《四十一歲》iAd 0.0.2：序章＋第一章</li>
+        </ul>
+      </div>
     </div>
   </div>
   <div class="diptych">
-    <a class="dip flame" href="#lieyan">
-      <img src="assets/img-977a536cd6bd.webp" alt="《烈焰戰棋》主視覺：領主舉起燃燒的劍，神官、弓箭手與魔道士站在棋盤格戰場上，敵軍在煙霧中逼近" />
-      <div class="shade"></div>
-      <div class="cap">
-        <div class="genre">戰棋 SRPG × ROGUELIKE</div>
-        <h2>烈焰戰棋</h2>
-        <p>8×8 小地圖，一眼看完整個戰場。敵人下一步打哪裡先標紅預告，你靠推擠與火焰蔓延解謎。四個職業選三人出戰，試玩版五關一輪，守護聖火祭壇與城鎮，帶著永久升級再戰一輪。</p>
-        <span class="go">看玩法 ↓</span>
-      </div>
-    </a>
     <a class="dip water" href="#fenshui">
       <img src="assets/img-7b05027d79a9.webp" alt="《分水汴》主視覺：水墨風架空水都臨汴，淨水師沈清立於水閘前，三條水道分流而下，遠處衰敗水車，商會金算盤與海盜朱紅刀旗分立兩岸" />
       <div class="shade"></div>
@@ -354,53 +368,201 @@
         <span class="go">看玩法 ↓</span>
       </div>
     </a>
+    <a class="dip qq" href="#qq">
+      <img src="assets/img-957f7346814f.webp" alt="《QQ一直都在》客廳場景實機畫面：真實照片去背的 QQ 站在鋼琴與飼料碗旁迎接，沙發、窗光與牠的窩都在畫面裡" />
+      <div class="shade"></div>
+      <div class="cap">
+        <div class="genre">寵物紀念 × 陪伴日常</div>
+        <h2>QQ一直都在</h2>
+        <p>真實照片的 2D 骨架，讓 QQ 回到日常：餵食、喝水、撫摸、去公園散步拋接球。沒有失敗、沒有懲罰，只有靜靜陪伴——QQ還在。</p>
+        <span class="go">看玩法 ↓</span>
+      </div>
+    </a>
+    <a class="dip flame" href="#lieyan">
+      <img src="assets/img-977a536cd6bd.webp" alt="《烈焰戰棋》主視覺：領主舉起燃燒的劍，神官、弓箭手與魔道士站在棋盤格戰場上，敵軍在煙霧中逼近" />
+      <div class="shade"></div>
+      <div class="cap">
+        <div class="genre">戰棋 SRPG × ROGUELIKE</div>
+        <h2>烈焰戰棋</h2>
+        <p>8×8 小地圖，一眼看完整個戰場。敵人下一步打哪裡先標紅預告，你靠推擠與火焰蔓延解謎。四個職業選三人出戰，試玩版五關一輪，守護聖火祭壇與城鎮，帶著永久升級再戰一輪。</p>
+        <span class="go">看玩法 ↓</span>
+      </div>
+    </a>
+    <a class="dip again" href="#again41">
+      <img src="assets/img-fc5e4cec14ac.webp" alt="《四十一歲：高中社團申請表，Again？》序章 CG：水彩繪本風的迎新社團博覽會，康輔社、手語社、文藝社、輕音社、熱舞社攤位沿著校園廣場排開" />
+      <div class="shade"></div>
+      <div class="cap">
+        <div class="genre">視覺小說 × 校園戀愛</div>
+        <h2>四十一歲</h2>
+        <p>41 歲的他走回高中社團博覽會。你在回憶裡做的每一個選擇，都像漣漪一樣，一點一點改變現在的人生。</p>
+        <span class="go">看開發進度 ↓</span>
+      </div>
+    </a>
   </div>
 </header>
 
 <main>
   <!-- 總覽 -->
-  <section aria-label="雙遊戲總覽">
+  <section aria-label="四款遊戲總覽">
     <div class="wrap">
-      <div class="compare" role="table" aria-label="兩款遊戲對照">
+      <div class="compare" role="table" aria-label="四款遊戲對照">
         <div class="row">
           <div class="cell head"></div>
-          <div class="cell f"><span class="gname">烈焰戰棋</span>（暫定）</div>
           <div class="cell w"><span class="gname">分水汴</span>（暫定）</div>
+          <div class="cell q"><span class="gname">QQ一直都在</span>（暫定）</div>
+          <div class="cell f"><span class="gname">烈焰戰棋</span>（暫定）</div>
+          <div class="cell a"><span class="gname">四十一歲</span>（暫定）</div>
         </div>
         <div class="row">
           <div class="cell head">類型</div>
-          <div class="cell f">回合制戰棋 SRPG</div>
           <div class="cell w">卡牌對戰 × 爬塔構築</div>
+          <div class="cell q">寵物紀念 × 陪伴日常</div>
+          <div class="cell f">回合制戰棋 SRPG</div>
+          <div class="cell a">高中校園戀愛視覺小說</div>
         </div>
         <div class="row">
           <div class="cell head">設計藍本</div>
-          <div class="cell f">《聖火降魔錄》職業與武器三角 ×《陷陣之志》意圖預告與推擠</div>
-          <div class="cell w">《爐石戰記》，並參考《殺戮尖塔》《怪物火車》</div>
+          <div class="cell w">水墨畫風＋《爐石戰記》＋《殺戮尖塔》</div>
+          <div class="cell q">2D骨架＋真實照片＋寵物紀念</div>
+          <div class="cell f">像素風格＋《陷陣之志》＋《聖火降魔錄》</div>
+          <div class="cell a">水彩畫風＋視覺小說＋漣漪影響</div>
         </div>
         <div class="row">
-          <div class="cell head">Roguelike 核心</div>
-          <div class="cell f">五關一輪（試玩版）、選 3 人出戰、火焰蔓延、每關三選一強化、大廳永久升級</div>
-          <div class="cell w">節點地圖爬塔、戰後選卡、遺物強化、水流系統推動站位、每一輪牌組都不同</div>
+          <div class="cell head">核心玩法</div>
+          <div class="cell w">末世水都三方搶水；牌組構築，分水致勝</div>
+          <div class="cell q">餵食散步，沒有懲罰；靜靜陪伴，QQ還在</div>
+          <div class="cell f">中古世紀，火焰為上；運籌帷幄，以火為師</div>
+          <div class="cell a">高中生活重新再來；回憶過去，改變現在</div>
         </div>
         <div class="row">
           <div class="cell head">開發日</div>
-          <div class="cell f">每週一、三、五</div>
-          <div class="cell w">每週二、四、六</div>
+          <div class="cell w">每週一</div>
+          <div class="cell q">每週二</div>
+          <div class="cell f">每週五</div>
+          <div class="cell a">每週六</div>
         </div>
         <div class="row">
           <div class="cell head">上線狀態</div>
-          <div class="cell f"><a href="https://ggs7719.github.io/blazing-tactics/" target="_blank" rel="noopener noreferrer"><strong>已上線 iAc 0.0.3 v03，開始玩 ↗</strong></a>（瀏覽器直接玩）</div>
-          <div class="cell w"><a href="https://ggs7719.github.io/fenshuibian/" target="_blank" rel="noopener noreferrer"><strong>已上線 iAa 0.3.1 v01，開始玩 ↗</strong></a>（瀏覽器直接玩；2026/12/31 下一個大版本更新）</div>
+          <div class="cell w"><a href="https://ggs7719.github.io/fenshuibian/" target="_blank" rel="noopener noreferrer"><strong>已上線 iAa 0.3.1 v01，開始玩 ↗</strong></a>（瀏覽器直接玩；12/31 iAa 0.6.1：海盜可試玩）</div>
+          <div class="cell q"><a href="https://ggs7719.github.io/qq-always-here/" target="_blank" rel="noopener noreferrer"><strong>已上線 iAb 0.1.7 v02，陪 QQ 一會兒 ↗</strong></a>（瀏覽器直接玩；12/31 iAb 0.2.1：房間／床上場景、現有圖片優化）</div>
+          <div class="cell f"><a href="https://ggs7719.github.io/blazing-tactics/" target="_blank" rel="noopener noreferrer"><strong>已上線 iAc 0.0.3 v03，開始玩 ↗</strong></a>（瀏覽器直接玩；12/31 iAc 0.1.1：前五章試玩版）</div>
+          <div class="cell a"><strong>開發中 iAd 0.0.1 v01</strong>（預計 12/31 iAd 0.0.2 上線序章＋第一章，尚未開放試玩）</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 烈焰戰棋 -->
+<!-- 分水汴 -->
+  <section class="water-sec" id="fenshui">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag" style="color:var(--teal-ink)">每週一開發 · 已上線 iAa 0.3.1 v01・瀏覽器直接玩</div>
+        <h2>分水汴</h2>
+        <p>以《爐石戰記》的卡牌對戰為底，改成爬塔式牌組構築。主題已定案：架空水都，末世水資源爭奪——商會、海盜、淨水師三方搶水。</p>
+      </div>
+      <figure class="game-art">
+        <img src="assets/img-7b05027d79a9.webp" alt="水墨風臨汴水都：沈清立於水閘前，三條水道分流，衰敗水車與鐵閘機關在遠處" loading="lazy" />
+        <figcaption>中國水墨風概念圖：架空水都臨汴，淨水師沈清立於水閘前，三條水道分流而下，商會金算盤與海盜朱紅刀旗分立兩岸。</figcaption>
+      </figure>
+      <div class="cols">
+        <div>
+          <p class="pitch">末世裡，水比命貴。架空水都臨汴靠水道與閘門活著：囤水抬價的商會、截流搶水的海盜、守渠淨水的淨水師，三方為了水源互不相讓。你扮演淨水師沈清，帶著一副牌沿水道爬塔前進，每一場戰鬥，都是在搶水。</p>
+          <ul class="rules">
+            <li><b>爬塔式牌組構築</b><span>沿節點地圖往上走：戰鬥、精英、事件、商店、休息點，最後對上海盜頭目羅三刀。</span></li>
+            <li><b>戰後選一張新卡</b><span>打贏之後從三張卡選一張加入牌組。牌組不是開局組好的，是這一路上長出來的。</span></li>
+            <li><b>遺物強化</b><span>沿途取得遺物，每一件都改變你玩牌的方式。</span></li>
+            <li><b>分水系統（本作的差異點）</b><span>水量同時是出牌費用與分水資源。每回合的水，拿去出牌，還是分進北、中、南三條水道升水位？涓流回血、暢流讓單位更強且出牌更便宜、洪流直接沖擊敵人；但放著乾涸的水道，敵人反而更兇。</span></li>
+          </ul>
+          <div class="btn-row" style="margin:20px 0 0">
+            <a class="btn teal play" href="https://ggs7719.github.io/fenshuibian/" target="_blank" rel="noopener noreferrer">開始玩《分水汴》 ↗</a>
+            <a class="btn feedback" href="https://docs.google.com/forms/d/e/1FAIpQLSedq2Cp8nI4wCMNOsW0p8GCqR5vXiDSqhmccmct38XEcQdkEg/viewform" target="_blank" rel="noopener noreferrer">填寫試玩回饋 ↗</a>
+          </div>
+          <p style="color:var(--muted);font-size:.9rem;margin:10px 2px 0">已上線 iAa 0.3.1 v01・瀏覽器直接玩，不用下載；預計 2026/12/31 更新 iAa 0.6.1：海盜可試玩。回饋表單不用登入、約 2 分鐘，你的意見會影響海盜試玩版。</p>
+        </div>
+        <div class="panel">
+          <h3>爬塔節點地圖</h3>
+          <p class="sub">玩法示意——點節點，看每一站會發生什麼事。</p>
+          <div class="nodes" id="node-map" role="group" aria-label="爬塔節點地圖示意">
+            <div class="node-row"><button type="button" class="node boss" data-node="boss" aria-pressed="false" aria-label="水壩閘門最終戰">閘</button></div>
+            <div class="node-link"></div>
+            <div class="node-row">
+              <button type="button" class="node" data-node="elite" aria-pressed="false" aria-label="精英戰鬥">精</button>
+              <button type="button" class="node" data-node="rest" aria-pressed="false" aria-label="休息點">休</button>
+            </div>
+            <div class="node-link"></div>
+            <div class="node-row">
+              <button type="button" class="node" data-node="event" aria-pressed="false" aria-label="事件">？</button>
+              <button type="button" class="node" data-node="shop" aria-pressed="false" aria-label="商店">店</button>
+              <button type="button" class="node" data-node="battle" aria-pressed="false" aria-label="一般戰鬥">戰</button>
+            </div>
+            <div class="node-link"></div>
+            <div class="node-row">
+              <button type="button" class="node" data-node="battle" aria-pressed="true" aria-label="一般戰鬥">戰</button>
+              <button type="button" class="node" data-node="event" aria-pressed="false" aria-label="事件">？</button>
+            </div>
+            <div class="node-link"></div>
+            <div class="node-row"><button type="button" class="node" data-node="start" aria-pressed="false" aria-label="起點">起</button></div>
+          </div>
+          <div class="node-info" id="node-info" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <h3 class="serif" style="margin:34px 0 4px;font-size:1.25rem">跟《殺戮尖塔》《怪物火車》不一樣的地方</h3>
+      <p style="color:var(--muted);margin:0;max-width:720px">兩款都是我們敬重的作品。《分水汴》想在它們的基礎上，加入「水」才有的玩法：</p>
+      <ul class="vs rules">
+        <li><b>分水</b><span>每一滴水都要分配。出牌還是分水，是每回合的核心決策，水位維持得好，整條水道的單位都受益。</span></li>
+        <li><b>乾與洪，兩個方向的壓力</b><span>乾涸水道的敵人攻擊更強，洪流則沖擊敵方前排與核心；戰鬥拖太久，漲潮會淹沒一切、逼出勝負。</span></li>
+        <li><b>三方搶水</b><span>商會囤水抬價、海盜截流速攻、淨水師守渠淨化。目前版本先扮演淨水師沈清，最終戰對上海盜頭目「截江客・羅三刀」。</span></li>
+      </ul>
+    </div>
+  </section>
+
+<!-- QQ一直都在 -->
+  <section class="qq-sec" id="qq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag" style="color:var(--rose-ink)">每週二開發 · 已上線 iAb 0.1.7 v02・瀏覽器直接玩</div>
+        <h2>QQ一直都在</h2>
+        <p>紀念陪伴我們十五年半的紅貴賓 QQ。這不是一款要贏的遊戲——沒有失敗、沒有愧疚機制，QQ 永遠不受苦。你打開它，牠就跑過來迎接你，親切地叫；剩下的，就是日常：餵食、喝水、撫摸、陪伴，去公園散步拋接球。</p>
+      </div>
+      <figure class="game-art">
+        <img src="assets/img-957f7346814f.webp" alt="《QQ一直都在》客廳場景實機畫面：真實照片去背的 QQ 站在鋼琴與飼料碗旁迎接，沙發、窗光與牠的窩都在畫面裡" loading="lazy" />
+        <figcaption>實機畫面（iAb 0.1.7 v02）。照片拼貼風：真實的 QQ 去背走進插畫客廳，飼料碗與水碗就在鋼琴下面，跟家裡一樣。</figcaption>
+      </figure>
+      <div class="cols">
+        <div>
+          <p class="pitch">QQ 用真實照片的 2D 骨架驅動——歪頭、眨眼、呼吸、小跑、跳躍、低頭，都是牠自己的樣子，不用 AI 補角度。叫聲也是從牠生前的影片擷取的真實錄音，迎接與遇狗時輪換播放。</p>
+          <ul class="rules">
+            <li><b>真實時間作息</b><span>跟著你的時鐘生活：14:00–15:00 午睡、22:00–07:00 夜睡。睡著時你可以安靜看牠睡、輕輕摸牠，或叫醒牠陪玩，由你選。</span></li>
+            <li><b>六種日常互動</b><span>餵食（飼料、雞肉、罐頭）、喝水、撫摸（摸頭、摸肚子會瞇眼睛）、陪伴、去公園散步與拋接球——牠會叼回來，也會叼著跑。</span></li>
+            <li><b>回憶角落</b><span>26 張 QQ 的照片都在這裡，點開可以放大慢慢看。這裡只有 QQ 的樣子。</span></li>
+            <li><b>換成自己的毛孩</b><span>上傳一張照片就能把主角換成你的寵物。照片與名字只存在你自己的瀏覽器，不上傳任何伺服器。</span></li>
+          </ul>
+          <div class="btn-row" style="margin:20px 0 0">
+            <a class="btn rose play" href="https://ggs7719.github.io/qq-always-here/" target="_blank" rel="noopener noreferrer">陪 QQ 一會兒 ↗</a>
+            <a class="btn feedback rose" href="https://docs.google.com/forms/d/e/1FAIpQLSek-XjLHnjdW5L3wsfuQlNatMXX9cE1QGi5xVgn-LuXwcVdEA/viewform" target="_blank" rel="noopener noreferrer">填寫試玩回饋 ↗</a>
+          </div>
+          <p style="color:var(--muted);font-size:.9rem;margin:10px 2px 0">已上線 iAb 0.1.7 v02・瀏覽器直接玩。手機請轉為橫向遊玩；回饋表單不用登入、約 2 分鐘。遊戲內建意見反饋，免登入就能留下想對 QQ 說的話。預計 2026/12/31 更新 iAb 0.2.1：房間／床上場景、現有圖片優化。</p>
+        </div>
+        <div class="panel">
+          <h3>試玩筆記</h3>
+          <p class="sub">上線後實際玩過一輪，記錄下做得好的地方與下一步想改的。</p>
+          <ul class="rules">
+            <li><b>迎接的瞬間成立</b><span>打開就跑來迎接、配上真實叫聲，第一秒就回到「回家有人等」的感覺。</span></li>
+            <li><b>作息讓陪伴有節奏</b><span>午睡與夜睡跟真實時間走，加上白天／午睡／夜晚預覽切換，想看牠睡覺不用等到半夜。</span></li>
+            <li><b>下一步：讓 QQ 更「站」在房間裡</b><span>目前 QQ 比例略小、腳下少了接地陰影，跟沙發、鋼琴的空間感還可以再貼合一點。</span></li>
+            <li><b>下一步：介面再收一點</b><span>上方工具列在手機橫向時偏擠，按鈕圖示風格可以統一；聲音在第一次點擊後才會出聲，提示可以更明顯。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- 烈焰戰棋 -->
   <section class="flame-sec" id="lieyan">
     <div class="wrap">
       <div class="sec-head">
-        <div class="tag" style="color:var(--ember-ink)">每週一、三、五開發 · 已上線 iAc 0.0.3 v03・瀏覽器直接玩</div>
+        <div class="tag" style="color:var(--ember-ink)">每週五開發 · 已上線 iAc 0.0.3 v03・瀏覽器直接玩</div>
         <h2>烈焰戰棋</h2>
         <p>聖火的職業與武器三角，裝進《陷陣之志》式的小戰場：8×8 棋盤單畫面看完，敵人的攻擊格子先標紅預告，傷害完全確定、不擲命中率。輸贏不靠運氣，靠你怎麼推擠、怎麼用火。五張地圖手工設計、張張不同，敵人約四分之一的初始位置每一輪不一樣。</p>
       </div>
@@ -476,117 +638,11 @@
     </div>
   </section>
 
-  <!-- 分水汴 -->
-  <section class="water-sec" id="fenshui">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="tag" style="color:var(--teal-ink)">每週二、四、六開發 · 已上線 iAa 0.3.1 v01・瀏覽器直接玩</div>
-        <h2>分水汴</h2>
-        <p>以《爐石戰記》的卡牌對戰為底，改成爬塔式牌組構築。主題已定案：架空水都，末世水資源爭奪——商會、海盜、淨水師三方搶水。</p>
-      </div>
-      <figure class="game-art">
-        <img src="assets/img-7b05027d79a9.webp" alt="水墨風臨汴水都：沈清立於水閘前，三條水道分流，衰敗水車與鐵閘機關在遠處" loading="lazy" />
-        <figcaption>中國水墨風概念圖：架空水都臨汴，淨水師沈清立於水閘前，三條水道分流而下，商會金算盤與海盜朱紅刀旗分立兩岸。</figcaption>
-      </figure>
-      <div class="cols">
-        <div>
-          <p class="pitch">末世裡，水比命貴。架空水都臨汴靠水道與閘門活著：囤水抬價的商會、截流搶水的海盜、守渠淨水的淨水師，三方為了水源互不相讓。你扮演淨水師沈清，帶著一副牌沿水道爬塔前進，每一場戰鬥，都是在搶水。</p>
-          <ul class="rules">
-            <li><b>爬塔式牌組構築</b><span>沿節點地圖往上走：戰鬥、精英、事件、商店、休息點，最後對上海盜頭目羅三刀。</span></li>
-            <li><b>戰後選一張新卡</b><span>打贏之後從三張卡選一張加入牌組。牌組不是開局組好的，是這一路上長出來的。</span></li>
-            <li><b>遺物強化</b><span>沿途取得遺物，每一件都改變你玩牌的方式。</span></li>
-            <li><b>分水系統（本作的差異點）</b><span>水量同時是出牌費用與分水資源。每回合的水，拿去出牌，還是分進北、中、南三條水道升水位？涓流回血、暢流讓單位更強且出牌更便宜、洪流直接沖擊敵人；但放著乾涸的水道，敵人反而更兇。</span></li>
-          </ul>
-          <div class="btn-row" style="margin:20px 0 0">
-            <a class="btn teal play" href="https://ggs7719.github.io/fenshuibian/" target="_blank" rel="noopener noreferrer">開始玩《分水汴》 ↗</a>
-            <a class="btn feedback" href="https://docs.google.com/forms/d/e/1FAIpQLSedq2Cp8nI4wCMNOsW0p8GCqR5vXiDSqhmccmct38XEcQdkEg/viewform" target="_blank" rel="noopener noreferrer">填寫試玩回饋 ↗</a>
-          </div>
-          <p style="color:var(--muted);font-size:.9rem;margin:10px 2px 0">已上線 iAa 0.3.1 v01・瀏覽器直接玩，不用下載；預計 2026/12/31 下一個大版本更新。回饋表單不用登入、約 2 分鐘，你的意見會影響下一個大版本。</p>
-        </div>
-        <div class="panel">
-          <h3>爬塔節點地圖</h3>
-          <p class="sub">玩法示意——點節點，看每一站會發生什麼事。</p>
-          <div class="nodes" id="node-map" role="group" aria-label="爬塔節點地圖示意">
-            <div class="node-row"><button type="button" class="node boss" data-node="boss" aria-pressed="false" aria-label="水壩閘門最終戰">閘</button></div>
-            <div class="node-link"></div>
-            <div class="node-row">
-              <button type="button" class="node" data-node="elite" aria-pressed="false" aria-label="精英戰鬥">精</button>
-              <button type="button" class="node" data-node="rest" aria-pressed="false" aria-label="休息點">休</button>
-            </div>
-            <div class="node-link"></div>
-            <div class="node-row">
-              <button type="button" class="node" data-node="event" aria-pressed="false" aria-label="事件">？</button>
-              <button type="button" class="node" data-node="shop" aria-pressed="false" aria-label="商店">店</button>
-              <button type="button" class="node" data-node="battle" aria-pressed="false" aria-label="一般戰鬥">戰</button>
-            </div>
-            <div class="node-link"></div>
-            <div class="node-row">
-              <button type="button" class="node" data-node="battle" aria-pressed="true" aria-label="一般戰鬥">戰</button>
-              <button type="button" class="node" data-node="event" aria-pressed="false" aria-label="事件">？</button>
-            </div>
-            <div class="node-link"></div>
-            <div class="node-row"><button type="button" class="node" data-node="start" aria-pressed="false" aria-label="起點">起</button></div>
-          </div>
-          <div class="node-info" id="node-info" aria-live="polite"></div>
-        </div>
-      </div>
-
-      <h3 class="serif" style="margin:34px 0 4px;font-size:1.25rem">跟《殺戮尖塔》《怪物火車》不一樣的地方</h3>
-      <p style="color:var(--muted);margin:0;max-width:720px">兩款都是我們敬重的作品。《分水汴》想在它們的基礎上，加入「水」才有的玩法：</p>
-      <ul class="vs rules">
-        <li><b>分水</b><span>每一滴水都要分配。出牌還是分水，是每回合的核心決策，水位維持得好，整條水道的單位都受益。</span></li>
-        <li><b>乾與洪，兩個方向的壓力</b><span>乾涸水道的敵人攻擊更強，洪流則沖擊敵方前排與核心；戰鬥拖太久，漲潮會淹沒一切、逼出勝負。</span></li>
-        <li><b>三方搶水</b><span>商會囤水抬價、海盜截流速攻、淨水師守渠淨化。目前版本先扮演淨水師沈清，最終戰對上海盜頭目「截江客・羅三刀」。</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- QQ一直都在 -->
-  <section class="qq-sec" id="qq">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="tag" style="color:var(--rose-ink)">已上線 iAb 0.1.7 v02・瀏覽器直接玩</div>
-        <h2>QQ一直都在</h2>
-        <p>紀念陪伴我們十五年半的紅貴賓 QQ。這不是一款要贏的遊戲——沒有失敗、沒有愧疚機制，QQ 永遠不受苦。你打開它，牠就跑過來迎接你，親切地叫；剩下的，就是日常：餵食、喝水、撫摸、陪伴，去公園散步拋接球。</p>
-      </div>
-      <figure class="game-art">
-        <img src="assets/img-957f7346814f.webp" alt="《QQ一直都在》客廳場景實機畫面：真實照片去背的 QQ 站在鋼琴與飼料碗旁迎接，沙發、窗光與牠的窩都在畫面裡" loading="lazy" />
-        <figcaption>實機畫面（iAb 0.1.7 v02）。照片拼貼風：真實的 QQ 去背走進插畫客廳，飼料碗與水碗就在鋼琴下面，跟家裡一樣。</figcaption>
-      </figure>
-      <div class="cols">
-        <div>
-          <p class="pitch">QQ 用真實照片的 2D 骨架驅動——歪頭、眨眼、呼吸、小跑、跳躍、低頭，都是牠自己的樣子，不用 AI 補角度。叫聲也是從牠生前的影片擷取的真實錄音，迎接與遇狗時輪換播放。</p>
-          <ul class="rules">
-            <li><b>真實時間作息</b><span>跟著你的時鐘生活：14:00–15:00 午睡、22:00–07:00 夜睡。睡著時你可以安靜看牠睡、輕輕摸牠，或叫醒牠陪玩，由你選。</span></li>
-            <li><b>六種日常互動</b><span>餵食（飼料、雞肉、罐頭）、喝水、撫摸（摸頭、摸肚子會瞇眼睛）、陪伴、去公園散步與拋接球——牠會叼回來，也會叼著跑。</span></li>
-            <li><b>回憶角落</b><span>26 張 QQ 的照片都在這裡，點開可以放大慢慢看。這裡只有 QQ 的樣子。</span></li>
-            <li><b>換成自己的毛孩</b><span>上傳一張照片就能把主角換成你的寵物。照片與名字只存在你自己的瀏覽器，不上傳任何伺服器。</span></li>
-          </ul>
-          <div class="btn-row" style="margin:20px 0 0">
-            <a class="btn rose play" href="https://ggs7719.github.io/qq-always-here/" target="_blank" rel="noopener noreferrer">陪 QQ 一會兒 ↗</a>
-            <a class="btn feedback rose" href="https://docs.google.com/forms/d/e/1FAIpQLSek-XjLHnjdW5L3wsfuQlNatMXX9cE1QGi5xVgn-LuXwcVdEA/viewform" target="_blank" rel="noopener noreferrer">填寫試玩回饋 ↗</a>
-          </div>
-          <p style="color:var(--muted);font-size:.9rem;margin:10px 2px 0">已上線 iAb 0.1.7 v02・瀏覽器直接玩。手機請轉為橫向遊玩；回饋表單不用登入、約 2 分鐘。遊戲內建意見反饋，免登入就能留下想對 QQ 說的話。</p>
-        </div>
-        <div class="panel">
-          <h3>試玩筆記</h3>
-          <p class="sub">上線後實際玩過一輪，記錄下做得好的地方與下一步想改的。</p>
-          <ul class="rules">
-            <li><b>迎接的瞬間成立</b><span>打開就跑來迎接、配上真實叫聲，第一秒就回到「回家有人等」的感覺。</span></li>
-            <li><b>作息讓陪伴有節奏</b><span>午睡與夜睡跟真實時間走，加上白天／午睡／夜晚預覽切換，想看牠睡覺不用等到半夜。</span></li>
-            <li><b>下一步：讓 QQ 更「站」在房間裡</b><span>目前 QQ 比例略小、腳下少了接地陰影，跟沙發、鋼琴的空間感還可以再貼合一點。</span></li>
-            <li><b>下一步：介面再收一點</b><span>上方工具列在手機橫向時偏擠，按鈕圖示風格可以統一；聲音在第一次點擊後才會出聲，提示可以更明顯。</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 四十一歲 -->
+<!-- 四十一歲 -->
   <section class="again-sec" id="again41">
     <div class="wrap">
       <div class="sec-head">
-        <div class="tag" style="color:var(--gold)">開發中 iAd 0.0.1 v01・目標 2026/12/31 上線序章＋第一章・尚未開放試玩</div>
+        <div class="tag" style="color:var(--gold)">每週六開發 · 開發中 iAd 0.0.1 v01・目標 2026/12/31 上線序章＋第一章・尚未開放試玩</div>
         <h2>四十一歲：高中社團申請表，Again？</h2>
         <p>第四款作品，高中校園戀愛視覺小說。41 歲、一事無成的上班族，在買飲料的路上經過母校，看見校門口的「迎新社團博覽會」——回憶就這樣被打開了。玩家在回憶裡做的每一個選擇，都會一點一點改變 41 歲的現實：先從聯絡人、照片、習慣這些小地方開始，不會一夜翻盤。</p>
       </div>
@@ -624,16 +680,16 @@
       <div class="sec-head">
         <div class="tag">2026/12/12 – 12/31</div>
         <h2>開發排程</h2>
-        <p>兩款遊戲輪流推進：一、三、五是《烈焰戰棋》日，二、四、六是《分水汴》日，週日休息或週檢。《分水汴》已上線 iAa 0.3.1 v01・瀏覽器直接玩，12 月 31 日下一個大版本更新；《烈焰戰棋》已上線 iAc 0.0.3 v03・瀏覽器直接玩，12 月 31 日里程碑版。</p>
+        <p>四款遊戲各有自己的日子：週一《分水汴》、週二《QQ一直都在》、週五《烈焰戰棋》、週六《四十一歲》，週三、週四彈性處理其他工作，週日休息或週檢。12 月 31 日四款一起交里程碑：《分水汴》iAa 0.6.1 海盜可試玩、《QQ一直都在》iAb 0.2.1 房間／床上場景與現有圖片優化、《烈焰戰棋》iAc 0.1.1 前五章試玩版、《四十一歲》iAd 0.0.2 序章＋第一章。</p>
       </div>
 
       <div class="week" aria-label="每週開發節奏">
-        <div class="day f"><div class="dow">一</div><div class="what">烈焰戰棋</div></div>
-        <div class="day w"><div class="dow">二</div><div class="what">分水汴</div></div>
-        <div class="day f"><div class="dow">三</div><div class="what">烈焰戰棋</div></div>
-        <div class="day w"><div class="dow">四</div><div class="what">分水汴</div></div>
+        <div class="day w"><div class="dow">一</div><div class="what">分水汴</div></div>
+        <div class="day q"><div class="dow">二</div><div class="what">QQ一直都在</div></div>
+        <div class="day rest"><div class="dow">三</div><div class="what">彈性 / 其他工作</div></div>
+        <div class="day rest"><div class="dow">四</div><div class="what">彈性 / 其他工作</div></div>
         <div class="day f"><div class="dow">五</div><div class="what">烈焰戰棋</div></div>
-        <div class="day w"><div class="dow">六</div><div class="what">分水汴</div></div>
+        <div class="day a"><div class="dow">六</div><div class="what">四十一歲</div></div>
         <div class="day rest"><div class="dow">日</div><div class="what">休息 / 週檢</div></div>
       </div>
 
@@ -642,15 +698,19 @@
           <h3>12 月開發日曆</h3>
           <div class="filters" role="group" aria-label="日曆篩選">
             <button type="button" data-filter="all" aria-pressed="true">全部</button>
-            <button type="button" data-filter="f" aria-pressed="false">烈焰戰棋</button>
             <button type="button" data-filter="w" aria-pressed="false">分水汴</button>
+            <button type="button" data-filter="q" aria-pressed="false">QQ一直都在</button>
+            <button type="button" data-filter="f" aria-pressed="false">烈焰戰棋</button>
+            <button type="button" data-filter="a" aria-pressed="false">四十一歲</button>
           </div>
         </div>
         <div class="cal" id="cal" aria-label="2026 年 12 月 12 日到 31 日開發日曆"></div>
         <div class="legend">
-          <span><i style="background:var(--ember)"></i>烈焰戰棋日（一、三、五）</span>
-          <span><i style="background:var(--teal)"></i>分水汴日（二、四、六）</span>
-          <span><i style="background:var(--gold)"></i>12/31 里程碑：《烈焰戰棋》里程碑版、《分水汴》下一個大版本更新</span>
+          <span><i style="background:var(--teal)"></i>分水汴日（週一）</span>
+          <span><i style="background:var(--rose)"></i>QQ一直都在日（週二）</span>
+          <span><i style="background:var(--ember)"></i>烈焰戰棋日（週五）</span>
+          <span><i style="background:var(--gold)"></i>四十一歲日（週六）</span>
+          <span><i style="background:var(--gold)"></i>12/31 里程碑：iAa 0.6.1、iAb 0.2.1、iAc 0.1.1、iAd 0.0.2</span>
         </div>
       </div>
 
@@ -658,17 +718,17 @@
         <div class="phase">
           <div class="when">12/12 – 12/19 · 第一週</div>
           <h4>核心玩法原型</h4>
-          <p>官網上線、玩法定案。兩款遊戲各做出能跑完一輪的核心循環：戰棋的五關與三選一、卡牌的爬塔與選卡。</p>
+          <p>官網上線、玩法定案。四款遊戲陸續成形：卡牌的爬塔與選卡、QQ 的日常陪伴、戰棋的五關與三選一、視覺小說的序章與第一章。</p>
         </div>
         <div class="phase">
           <div class="when">12/21 – 12/26 · 第二週</div>
           <h4>內容與平衡</h4>
-          <p>補齊職業、卡牌與遺物內容，調整數值與難度曲線，讓每一輪的隨機都「有驚喜、但講道理」。</p>
+          <p>照新排程各推一款：分水汴海盜、QQ 房間／床上、烈焰戰棋前五章、四十一歲序章＋第一章，補齊內容並調整數值與難度。</p>
         </div>
         <div class="phase">
           <div class="when">12/28 – 12/31 · 收尾</div>
           <h4>打磨與上架</h4>
-          <p>完整測試、修 bug、整理試玩頁面。《分水汴》已上線 iAa 0.3.1 v01 並持續更新，12 月 31 日下一個大版本更新；《烈焰戰棋》iAc 0.0.3 v03 已上線，瀏覽器打開就能玩。</p>
+          <p>完整測試、修 bug、整理試玩頁面。12 月 31 日四款里程碑一起上：《分水汴》iAa 0.6.1 海盜可試玩、《QQ一直都在》iAb 0.2.1 房間／床上場景與圖片優化、《烈焰戰棋》iAc 0.1.1 前五章試玩版、《四十一歲》iAd 0.0.2 序章＋第一章。</p>
         </div>
       </div>
     </div>
@@ -683,6 +743,16 @@
         <p>四款作品的開發過程，都記錄在這裡。做完什麼、改了什麼、為什麼改，一篇一篇寫下來。</p>
       </div>
       <div class="log">
+        <article class="entry">
+          <div class="meta">2026 年 12 月 18 日（五）· 第 010 篇</div>
+          <h3>思源初衷改版：開了十年的網站公司，想起一開始想做的是遊戲</h3>
+          <div class="body">
+            <p>今天把「思源初衷」整個整理了一遍。首頁小標改成<strong>思源者股份有限公司．遊戲開發部</strong>，大標下加了一句副標——<strong>「開了十年的網站公司，突然想起來：一開始我們想做的是遊戲！」</strong>這就是這個網站存在的原因。</p>
+            <p>四款遊戲的順序全站統一：<strong>《分水汴》</strong>（水墨畫風＋爐石戰記＋殺戮尖塔）、<strong>《QQ一直都在》</strong>（2D骨架＋真實照片＋寵物紀念）、<strong>《烈焰戰棋》</strong>（像素風格＋陷陣之志＋聖火降魔錄）、<strong>《四十一歲：高中社團申請表，Again？》</strong>（水彩畫風＋視覺小說＋漣漪影響）。首頁變成四張卡，總覽對照表也補齊四款——四款名稱目前都是暫定，開發中可能更名。</p>
+            <p>開發排程也改了：一款遊戲一天，週一《分水汴》、週二《QQ一直都在》、週五《烈焰戰棋》、週六《四十一歲》，週三、週四彈性處理其他工作，週日休息或週檢。倒數計時加到秒，12 月 31 日的里程碑寫清楚了：<strong>《分水汴》iAa 0.6.1 海盜可試玩、《QQ一直都在》iAb 0.2.1 房間／床上場景與現有圖片優化、《烈焰戰棋》iAc 0.1.1 前五章試玩版、《四十一歲》iAd 0.0.2 序章＋第一章</strong>。</p>
+            <p>三款已上線的遊戲現在就能玩，瀏覽器打開就好。12 月 31 日見。</p>
+          </div>
+        </article>
         <article class="entry">
           <div class="meta">2026 年 12 月 17 日（四）· 第 009 篇</div>
           <h3>第四款作品登場：《四十一歲》iAd 0.0.1 v01 開發中</h3>
@@ -785,28 +855,19 @@
       <div class="sec-head">
         <div class="tag">三款遊戲已上線 — 瀏覽器直接玩</div>
         <h2>現在就能玩</h2>
-        <p>《分水汴》已上線 iAa 0.3.1 v01・瀏覽器直接玩，預計 2026/12/31 下一個大版本更新；《QQ一直都在》已上線 iAb 0.1.7 v02・瀏覽器直接玩，現在就能陪 QQ；《烈焰戰棋》已上線 iAc 0.0.3 v03・瀏覽器直接玩。不用下載。第四款《四十一歲》iAd 0.0.1 v01 開發中，目標 12/31 上線，尚未開放試玩。</p>
+        <p>《分水汴》已上線 iAa 0.3.1 v01，12/31 更新 iAa 0.6.1：海盜可試玩；《QQ一直都在》已上線 iAb 0.1.7 v02，12/31 更新 iAb 0.2.1：房間／床上場景、現有圖片優化；《烈焰戰棋》已上線 iAc 0.0.3 v03，12/31 更新 iAc 0.1.1：前五章試玩版。都不用下載、瀏覽器直接玩。第四款《四十一歲》iAd 0.0.1 v01 開發中，預計 12/31 以 iAd 0.0.2 上線序章＋第一章，尚未開放試玩。</p>
       </div>
       <div class="demo-grid">
-        <div class="demo-card">
-          <img src="assets/img-977a536cd6bd.webp" alt="《烈焰戰棋》主視覺" loading="lazy" />
-          <div class="in">
-            <h3>烈焰戰棋<span class="chip f">已上線 iAc 0.0.3 v03</span></h3>
-            <p>四個職業選三人，在 8×8 棋盤上看意圖、推敵人、用火焰蔓延守住祭壇與城鎮。五關一輪，倒下就回大廳變強再來。</p>
-            <div class="btn-row"><a class="btn ember play" href="https://ggs7719.github.io/blazing-tactics/" target="_blank" rel="noopener noreferrer">開始玩《烈焰戰棋》 ↗</a><a class="btn feedback" href="https://docs.google.com/forms/d/e/1FAIpQLScQx9kZyFivMfSCB95fqi2TW5R5thMD4yfLvk9NLUvOPPZ_LQ/viewform" target="_blank" rel="noopener noreferrer">填寫試玩回饋 ↗</a></div>
-            <p style="font-size:.9rem;margin:10px 2px 0">不用登入、約 2 分鐘，你的意見會影響 12/31 里程碑版。</p>
-          </div>
-        </div>
         <div class="demo-card">
           <img src="assets/img-7b05027d79a9.webp" alt="《分水汴》水墨風主視覺" loading="lazy" />
           <div class="in">
             <h3>分水汴<span class="chip w">已上線 iAa 0.3.1 v01</span></h3>
-            <p>現在就能玩！帶著初始牌組走進末世水都，選卡、拿遺物，在商會、海盜、淨水師三方搶水之間分水搶勝。已上線 iAa 0.3.1 v01・瀏覽器直接玩、不用下載，會持續更新，預計 2026/12/31 下一個大版本更新。</p>
+            <p>現在就能玩！帶著初始牌組走進末世水都，選卡、拿遺物，在商會、海盜、淨水師三方搶水之間分水搶勝。瀏覽器直接玩、不用下載。</p>
             <div class="btn-row">
               <a class="btn teal play" href="https://ggs7719.github.io/fenshuibian/" target="_blank" rel="noopener noreferrer">開始玩《分水汴》 ↗</a>
               <a class="btn feedback" href="https://docs.google.com/forms/d/e/1FAIpQLSedq2Cp8nI4wCMNOsW0p8GCqR5vXiDSqhmccmct38XEcQdkEg/viewform" target="_blank" rel="noopener noreferrer">填寫試玩回饋 ↗</a>
             </div>
-            <p style="font-size:.9rem;margin:10px 2px 0">不用登入、約 2 分鐘，你的意見會影響下一個大版本。</p>
+            <p style="font-size:.9rem;margin:10px 2px 0">12/31 更新 iAa 0.6.1：海盜可試玩。回饋表單不用登入、約 2 分鐘，你的意見會影響海盜試玩版。</p>
           </div>
         </div>
         <div class="demo-card">
@@ -818,7 +879,16 @@
               <a class="btn rose play" href="https://ggs7719.github.io/qq-always-here/" target="_blank" rel="noopener noreferrer">陪 QQ 一會兒 ↗</a>
               <a class="btn feedback rose" href="https://docs.google.com/forms/d/e/1FAIpQLSek-XjLHnjdW5L3wsfuQlNatMXX9cE1QGi5xVgn-LuXwcVdEA/viewform" target="_blank" rel="noopener noreferrer">填寫試玩回饋 ↗</a>
             </div>
-            <p style="font-size:.9rem;margin:10px 2px 0">手機請轉為橫向遊玩；回饋表單不用登入、約 2 分鐘。遊戲內也可留下想對 QQ 說的話。</p>
+            <p style="font-size:.9rem;margin:10px 2px 0">12/31 更新 iAb 0.2.1：房間／床上場景、現有圖片優化。手機請轉為橫向遊玩；回饋表單不用登入、約 2 分鐘。</p>
+          </div>
+        </div>
+        <div class="demo-card">
+          <img src="assets/img-977a536cd6bd.webp" alt="《烈焰戰棋》主視覺" loading="lazy" />
+          <div class="in">
+            <h3>烈焰戰棋<span class="chip f">已上線 iAc 0.0.3 v03</span></h3>
+            <p>四個職業選三人，在 8×8 棋盤上看意圖、推敵人、用火焰蔓延守住祭壇與城鎮。五關一輪，倒下就回大廳變強再來。</p>
+            <div class="btn-row"><a class="btn ember play" href="https://ggs7719.github.io/blazing-tactics/" target="_blank" rel="noopener noreferrer">開始玩《烈焰戰棋》 ↗</a><a class="btn feedback" href="https://docs.google.com/forms/d/e/1FAIpQLScQx9kZyFivMfSCB95fqi2TW5R5thMD4yfLvk9NLUvOPPZ_LQ/viewform" target="_blank" rel="noopener noreferrer">填寫試玩回饋 ↗</a></div>
+            <p style="font-size:.9rem;margin:10px 2px 0">12/31 更新 iAc 0.1.1：前五章試玩版。回饋表單不用登入、約 2 分鐘，你的意見會影響前五章。</p>
           </div>
         </div>
         <div class="demo-card">
@@ -826,7 +896,7 @@
           <div class="in">
             <h3>四十一歲<span class="chip a">開發中 iAd 0.0.1 v01</span></h3>
             <p>高中校園戀愛視覺小說。41 歲的他走回社團博覽會，你在回憶裡的每個選擇，都會一點一點改寫現在的人生。</p>
-            <p style="font-size:.9rem;margin:10px 2px 0">目標 2026/12/31 上線序章＋第一章，瀏覽器直接玩。目前尚未開放試玩，敬請期待。</p>
+            <p style="font-size:.9rem;margin:10px 2px 0">預計 2026/12/31 以 iAd 0.0.2 上線序章＋第一章，瀏覽器直接玩。目前尚未開放試玩，敬請期待。</p>
           </div>
         </div>
       </div>
@@ -865,7 +935,7 @@
 <footer>
   <div class="wrap">
     <div class="fname">思源初衷</div>
-    <p>思源者工作室的遊戲開發誌。《烈焰戰棋》與《分水汴》皆為暫定名稱，開發中可能更名。《分水汴》已上線 iAa 0.3.1 v01、《QQ一直都在》已上線 iAb 0.1.7 v02，瀏覽器直接玩；《烈焰戰棋》已上線 iAc 0.0.3 v03，瀏覽器直接玩；2026/12/31《分水汴》下一個大版本更新；第四款《四十一歲：高中社團申請表，Again？》iAd 0.0.1 v01 開發中，目標 2026/12/31 上線序章＋第一章。</p>
+    <p>思源者股份有限公司．遊戲開發部的遊戲開發誌。開了十年的網站公司，突然想起來：一開始我們想做的是遊戲！《分水汴》《QQ一直都在》《烈焰戰棋》《四十一歲》四款遊戲皆為暫定名稱，開發中可能更名。《分水汴》已上線 iAa 0.3.1 v01、《QQ一直都在》已上線 iAb 0.1.7 v02、《烈焰戰棋》已上線 iAc 0.0.3 v03，瀏覽器直接玩；《四十一歲：高中社團申請表，Again？》iAd 0.0.1 v01 開發中。2026/12/31 里程碑：《分水汴》iAa 0.6.1 海盜可試玩、《QQ一直都在》iAb 0.2.1 房間／床上場景與圖片優化、《烈焰戰棋》iAc 0.1.1 前五章試玩版、《四十一歲》iAd 0.0.2 序章＋第一章。</p>
   </div>
 </footer>
 
@@ -880,13 +950,15 @@
     var diff = target - now;
     var d = document.getElementById("cd-days"),
         h = document.getElementById("cd-hours"),
-        m = document.getElementById("cd-mins");
-    if (diff <= 0){ d.textContent = "0"; h.textContent = "0"; m.textContent = "0"; return; }
+        m = document.getElementById("cd-mins"),
+        sec = document.getElementById("cd-secs");
+    if (diff <= 0){ d.textContent = "0"; h.textContent = "0"; m.textContent = "0"; sec.textContent = "0"; return; }
     d.textContent = Math.floor(diff / 86400000);
     h.textContent = Math.floor(diff % 86400000 / 3600000);
     m.textContent = Math.floor(diff % 3600000 / 60000);
+    sec.textContent = Math.floor(diff % 60000 / 1000);
   }
-  tick(); setInterval(tick, 30000);
+  tick(); setInterval(tick, 1000);
 
   /* 烈焰戰棋：一輪循環 stepper */
   var flameSteps = [
@@ -1034,8 +1106,11 @@
     var cell = document.createElement("div");
     var cls, lbl;
     if (day === 31){ cls = "launch"; lbl = "里程碑"; }
-    else if (dow === 1 || dow === 3 || dow === 5){ cls = "f"; lbl = "烈焰戰棋"; }
-    else if (dow === 2 || dow === 4 || dow === 6){ cls = "w"; lbl = "分水汴"; }
+    else if (dow === 1){ cls = "w"; lbl = "分水汴"; }
+    else if (dow === 2){ cls = "q"; lbl = "QQ一直都在"; }
+    else if (dow === 5){ cls = "f"; lbl = "烈焰戰棋"; }
+    else if (dow === 6){ cls = "a"; lbl = "四十一歲"; }
+    else if (dow === 3 || dow === 4){ cls = "rest"; lbl = "彈性 / 其他工作"; }
     else { cls = "rest"; lbl = "休息 / 週檢"; }
     cell.className = "cell " + cls;
     cell.dataset.kind = cls;
