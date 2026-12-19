@@ -294,6 +294,11 @@
   .entry .meta{font-size:.85rem;color:var(--muted);letter-spacing:.08em}
   .entry h3{margin:2px 0 8px;font-size:1.25rem;font-weight:900}
   .entry .body{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+  .devlog-more{margin-top:18px}
+  .devlog-more summary{cursor:pointer;font-weight:700;color:var(--gold);padding:12px 4px;list-style:none}
+  .devlog-more summary::-webkit-details-marker{display:none}
+  .devlog-more summary::after{content:" ▾"}
+  .devlog-more[open] summary::after{content:" ▴"}
   .entry .body p{margin:0 0 12px}
   .entry .body p:last-child{margin-bottom:0}
   .entry ul{margin:0;padding-left:1.2em;color:var(--muted)}
@@ -308,9 +313,10 @@
   @media (max-width:760px){.demo-grid{grid-template-columns:repeat(2,1fr)}}
   .demo-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
   .demo-card .in{flex:1;display:flex;flex-direction:column}
-  .demo-card .desc{min-height:4.6em}
+  .demo-card h3{min-height:3.6em}
+  .demo-card .desc{height:4.6em;overflow:hidden}
   .demo-card .btn-row{margin-top:auto}
-  .demo-card .note{font-size:.9rem;margin:12px 2px 0;min-height:4.4em}
+  .demo-card .note{font-size:.9rem;margin:12px 2px 0;height:4.4em;overflow:hidden}
   .demo-card img{width:100%;aspect-ratio:16/7;object-fit:cover}
   .demo-card .in{padding:16px 16px 18px}
   .demo-card h3{margin:0 0 4px;font-size:1.08rem;font-weight:900}
@@ -587,7 +593,7 @@
         <p>聖火祭壇與城鎮在火焰中搖搖欲墜，你帶著三名英雄守住它們。敵人下一步打哪裡，全部先給你看；你能做的，是移動、攻擊、推擠，把敵人的攻擊推偏一格，或把牠推進火裡。火焰會沿著森林蔓延，燒過的地方變成焦土——火是敵人，也是武器。目前<span data-game="blazing-tactics" data-field="status">已上線</span>，瀏覽器直接玩。預計 12/31 前<span data-game="blazing-tactics" data-field="milestone-note">五關一輪完成</span>。</p>
       </div>
       <figure class="game-art">
-        <img src="assets/blazing-gameplay.gif" alt="《烈焰戰棋》實機戰鬥畫面動圖：第1關祭壇初火棋盤，選取單位顯示移動範圍並前進" loading="lazy" />
+        <img src="assets/blazing-gameplay-v2.gif" alt="《烈焰戰棋》實機戰鬥畫面動圖：第1關祭壇初火棋盤，選取單位顯示移動範圍並前進" loading="lazy" />
         <figcaption>實機畫面（動圖）：第 1 關「祭壇初火」，選取領主、重甲騎士、弓箭手，移動範圍與射程全部先給你看。</figcaption>
       </figure>
       <div class="cols">
@@ -814,7 +820,10 @@
             <p>這一版是 iAc 0.0.3 v03，離 12 月 31 日里程碑版還有一段路，會持續打磨平衡與介面。現在三款遊戲都在線上：《分水汴》iAa 0.3.1 v01、《QQ一直都在》iAb 0.1.7 v02、《烈焰戰棋》iAc 0.0.3 v03，全部瀏覽器直接玩。</p>
           </div>
         </article>
-        <article class="entry">
+        
+        <details class="devlog-more">
+          <summary>顯示更早的開發日誌（共 7 篇）</summary>
+<article class="entry">
           <div class="meta">2026 年 12 月 16 日（三）· 第 007 篇</div>
           <h3>三款遊戲換上新版號：iAa、iAb、iAc</h3>
           <div class="body">
@@ -888,6 +897,7 @@
             <p>下一步：先把兩款遊戲的核心循環各做成能玩的原型。下一篇日誌，見真章。</p>
           </div>
         </article>
+        </details>
       </div>
     </div>
   </section>
@@ -978,7 +988,7 @@
 <footer>
   <div class="wrap">
     <div class="fname">思源初衷</div>
-    <p>思源者股份有限公司．遊戲開發部的遊戲開發誌。開了十年的網站公司，突然想起來：一開始我們要做的是遊戲！《分水汴》《QQ一直都在》《烈焰戰棋》《四十一歲》四款遊戲皆為暫定名稱，開發中可能更名。《分水汴》<span data-game="fenshuibian" data-field="status">已上線</span>、《QQ一直都在》<span data-game="qq-always-here" data-field="status">已上線</span>、《烈焰戰棋》<span data-game="blazing-tactics" data-field="status">已上線</span>，瀏覽器直接玩；《四十一歲：高中社團申請表，Again？》<span data-game="again-41-club-application" data-field="status">已上線</span>，序章＋第一章瀏覽器直接玩。2026/12/31 里程碑：《分水汴》<span data-game="fenshuibian" data-field="milestone-note">海盜可試玩</span>、《QQ一直都在》<span data-game="qq-always-here" data-field="milestone-note">房間／床上場景與圖片優化（已達成）</span>、《烈焰戰棋》預計 <span data-game="blazing-tactics" data-field="milestone-note">五關一輪完成</span>、《四十一歲》<span data-game="again-41-club-application" data-field="milestone-note">後續優化與正式試玩版</span>。</p>
+    <p>思源者股份有限公司．遊戲開發部的副業記錄。開了十年的網站公司，突然想起來：一開始我們要做的是遊戲！<br>四款遊戲Demo皆已上線，瀏覽器免登入直接玩；開發中為暫定名稱，正式上線可能更名。</p>
   </div>
 </footer>
 
