@@ -1175,8 +1175,10 @@
       .then(function(v){
         document.querySelectorAll('[data-game="' + slug + '"]').forEach(function(el){
           var field = el.getAttribute("data-field");
-          if (field === "version" && v.code && v.version){
-            el.textContent = v.code + " " + v.version + (el.getAttribute("data-build") && v.build ? " " + v.build : "");
+          if (field === "version" && v.version){
+            var label = String(v.version);
+            if (v.code && label.indexOf(v.code) !== 0) label = v.code + " " + label;
+            el.textContent = label;
           } else if (field === "status" && v.status){
             el.textContent = String(v.status).split("・")[0];
           } else if (field === "milestone" && v.milestone && v.milestone.version){
